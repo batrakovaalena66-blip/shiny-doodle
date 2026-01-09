@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Тест: Какая порода собаки вам подходит?</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <div class="container" id="app">
+        <h1>🐕 Какая порода собаки вам подходит?</h1>
+        <p>Выбирайте ту собаку, которая вам больше нравится.</p>
+        <div class="progress">Вопрос <span id="current">1</span> из <span id="total">10</span></div>
+        
+        <div class="photos-container" id="photosContainer">
+            <!-- Сюда будут вставляться две фотографии -->
+        </div>
+        
+        <div class="result-container" id="resultContainer" style="display: none;">
+            <h2>Ваша идеальная порода: <span id="resultBreed">...</span></h2>
+            <img id="resultImage" src="" alt="Фото породы">
+            <p id="resultDescription">...</p>
+            <button onclick="location.reload()">Пройти тест снова</button>
+        </div>
+    </div>
+</body>
+</html>
